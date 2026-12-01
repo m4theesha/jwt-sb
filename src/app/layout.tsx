@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "JWT Demo - 4zeroiv",
-  description: "This is a demo of JWT using the JWT library from 4zeroiv",
+  title: "JWT Demo - Matheesha Senevirathne",
+  description: "This is a demo of JWT using the JWT library from @m4theesha on Github",
 };
 
 export default function RootLayout({
